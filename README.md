@@ -1,2 +1,2 @@
-# belajar-github
-Repository latihan GitHub untuk mata kuliah Cloud Computing
+Halo! Ini repository pertama saya.
+Saya sedang belajar GitHub untuk DevOps & CI/CD.
